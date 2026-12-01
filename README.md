@@ -41,25 +41,38 @@ Live Application: https://fintrack-production-9afa8444.up.railway.app
 📁 Project Structure
 
 FinTrack/
+│
 ├── Dockerfile
 ├── pom.xml
+│
 ├── sql/
 │   └── schema.sql
+│
 ├── WebContent/
+│   │
 │   ├── WEB-INF/
 │   │   └── web.xml
+│   │
 │   └── pages/
 │       ├── login.html
 │       ├── dashboard.html
 │       ├── expenses.html
 │       ├── categories.html
 │       └── analytics.html
-└── src/main/java/com/expensetracker/
-    ├── model/
-    ├── dao/
-    ├── servlet/
-    └── util/
-
+│
+└── src/
+    └── main/
+        └── java/
+            └── com/
+                └── expensetracker/
+                    │
+                    ├── model/
+                    │
+                    ├── dao/
+                    │
+                    ├── servlet/
+                    │
+                    └── util/
 ⚙️ Local Setup & Installation
 
 Prerequisites
